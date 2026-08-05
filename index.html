@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>Untuk Fhany 💙</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@400;500;600;700&family=Cormorant+Garamond:ital@0;1&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/peerjs@1.5.2/dist/peerjs.min.js"></script>
+</head>
+
+<body>
+
+  <audio id="bg-music" src="assets/audio/song.mp3" loop preload="auto"></audio>
+  <button id="music-toggle" class="music-toggle hidden" aria-label="Mute/unmute musik">🔊</button>
+
+  <!-- ================= LOADING SCREEN ================= -->
+  <section id="loading-screen" class="screen">
+    <div class="loading-inner">
+      <div class="loading-heart">
+        <svg viewBox="0 0 32 29" class="heart-svg">
+          <path
+            d="M16 28.5C16 28.5 1 19.6 1 9.4C1 4.5 4.9 1 9.4 1C12.4 1 15 2.6 16 5.2C17 2.6 19.6 1 22.6 1C27.1 1 31 4.5 31 9.4C31 19.6 16 28.5 16 28.5Z" />
+        </svg>
+      </div>
+      <p class="loading-text">Menyiapkan sesuatu yang spesial<span
+          class="dots"><span>.</span><span>.</span><span>.</span></span></p>
+      <div class="loading-bar">
+        <div class="loading-bar-fill"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KEYPAD SCREEN ================= -->
+  <section id="keypad-screen" class="screen hidden">
+    <div class="keypad-card">
+      <p class="keypad-eyebrow">Akses Terbatas</p>
+      <h1 class="keypad-title">Halo, Fhany 💙</h1>
+      <p class="keypad-sub">Kejutan ini cuma bisa dibuka oleh satu orang.<br>Masukkan kode rahasianya ya.</p>
+
+      <div class="code-dots" id="code-dots">
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+      </div>
+      <p class="keypad-error" id="keypad-error">Kode belum tepat, coba lagi ya 🙂</p>
+
+      <div class="keypad-grid" id="keypad-grid">
+        <button class="key" data-key="1">1</button>
+        <button class="key" data-key="2">2</button>
+        <button class="key" data-key="3">3</button>
+        <button class="key" data-key="4">4</button>
+        <button class="key" data-key="5">5</button>
+        <button class="key" data-key="6">6</button>
+        <button class="key" data-key="7">7</button>
+        <button class="key" data-key="8">8</button>
+        <button class="key" data-key="9">9</button>
+        <button class="key key-ghost" data-key="clear">Hapus</button>
+        <button class="key" data-key="0">0</button>
+        <button class="key key-ghost" data-key="back">⌫</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FLOWER SCREEN ================= -->
+  <section id="flower-screen" class="screen hidden">
+    <div id="flower-field"></div>
+    <p class="flower-caption" id="flower-caption">Selamat Ulang Tahun, Fhany 🌸</p>
+  </section>
+
+  <!-- ================= MAIN SCREEN (background stays till the end) ================= -->
+  <section id="main-screen" class="screen hidden">
+    <div class="bg-photo" id="bg-photo">
+      <img src="assets/background/bg.jpg" alt="Kenangan kita" id="bg-img">
+      <div class="bg-overlay"></div>
+      <div class="bg-veil" id="bg-veil"></div>
+    </div>
+
+    <div id="butterfly-layer"></div>
+
+    <header class="main-header" id="main-header">
+      <p class="main-eyebrow">06 . 08 . 2026</p>
+      <h1 class="main-title">Happy Birthday</h1>
+      <p class="main-name">Fhany Afnan Jannati</p>
+    </header>
+
+    <div class="message-card" id="message-card">
+      <div class="message-card-inner">
+        <p class="message-kicker">Sebuah Surat Kecil, Untukmu</p>
+        <div class="message-body" id="message-body">
+          <p>Hyy cantikk,</p>
+          <p>Di hari yang spesial ini, kk cuma mau kamu tau soal satu hal paling sederhana tapi paling penting: kk
+            bersyukur banget kamu ada dan lahir ke dunia ini. Karena kalau bukan karena hari kamu lahir, mungkin nggak
+            akan pernah ada cerita tentang "kita".</p>
+          <p>Happy Birthday, Fhany Afnan Jannati. Semoga di usia yang baru ini, segala hal baik selalu berpihak sama
+            kamu — kesehatan yang selalu terjaga, hati yang selalu tenang, rezeki yang selalu cukup, serta mimpi-mimpi
+            yang perlahan tapi pasti jadi kenyataan.</p>
+          <p>Sejak 10 Juli 2025, hari di mana kita akhirnya sepakat untuk saling menjaga dan berkomitmen satu sama lain,
+            kk belajar banyak hal dari kamu. Belajar sabar, belajar mendengarkan, belajar apa artinya memikirkan orang
+            lain sebelum diri sendiri. Kamu bukan cuma jadi orang yang kk sayang, tapi juga jadi rumah kecil tempat kk
+            pulang setiap harinya.</p>
+          <p>kk tahu perjalanan kita nggak selalu mulus. Ada hari-hari yang berat, ada salah paham, ada capek yang
+            datang silih berganti. Tapi setiap kali kk lihat kamu bertahan, kk jadi makin yakin bahwa kamu adalah orang
+            yang tepat untuk kk perjuangkan sampai kapan pun.</p>
+          <p>Terima kasih sudah selalu ada, Fhan. Terima kasih untuk setiap tawa yang kamu bagi, untuk setiap pesan yang
+            kamu kirim sehingga membuat kk tersenyum, untuk setiap perhatian yang diam-diam kamu berikan. Kamu mungkin
+            nggak selalu bilang, tapi kk selalu bisa merasakannya.</p>
+          <p>Di ulang tahunmu ini, kk cuma punya satu harapan sederhana: semoga kita bisa terus berjalan beriringan,
+            bertumbuh bersama, dan merayakan lebih banyak lagi hari-hari spesial seperti ini — bukan cuma lewat layar,
+            tapi suatu hari nanti berdampingan sungguhan.</p>
+          <p>Selamat ulang tahun, cantik... kk sayang kamu, hari ini, besok, dan seterusnya serta di setiap hari ulang
+            tahunmu yang akan datang.</p>
+          <p class="message-signoff">Love you cantik..,<br>💙💙💙💙💙💙💙💙💙💙</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="next-cta" id="next-cta-1">
+      <button type="button" class="next-btn" id="btn-next-1">Lanjut <span class="arrow">➜</span></button>
+    </div>
+
+    <!-- ================= GIFT BOX SECTION ================= -->
+    <section class="gift-section" id="gift-section" hidden>
+      <p class="gift-eyebrow">Tunggu dulu...</p>
+      <p class="gift-title">Ada satu kejutan lagi buat kamu 🎁</p>
+      <p class="gift-sub">Pilih satu kado di bawah ini untuk dibuka yaa</p>
+
+      <div class="gift-grid" id="gift-grid">
+        <button type="button" class="gift-box" data-index="0">
+          <span class="gift-emoji">🎁</span>
+          <span class="gift-label">Kado 1</span>
+        </button>
+        <button type="button" class="gift-box" data-index="1">
+          <span class="gift-emoji">🎁</span>
+          <span class="gift-label">Kado 2</span>
+        </button>
+        <button type="button" class="gift-box" data-index="2">
+          <span class="gift-emoji">🎁</span>
+          <span class="gift-label">Kado 3</span>
+        </button>
+        <button type="button" class="gift-box" data-index="3">
+          <span class="gift-emoji">🎁</span>
+          <span class="gift-label">Kado 4</span>
+        </button>
+      </div>
+
+      <p class="gift-note" id="gift-note">Sentuh salah satu kado untuk membukanya</p>
+    </section>
+
+    <!-- ================= FINAL TEASE MESSAGE ================= -->
+    <div class="message-card final-message-card" id="final-message-card" hidden>
+      <div class="message-card-inner">
+        <p class="message-kicker">Eh, Tunggu Dulu...</p>
+        <div class="message-body">
+          <p class="final-message-text">kk bercanda cantikk, masa iya di harimu yang spesial ini kk ndak ngasi apa-apa,
+            adaaa kok tapiii kmu harus sabar nunggu okeey 💙</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="reply-box" id="reply-box" hidden>
+      <p class="reply-title">Tulis pesan balasanmu di sini yaa 💌</p>
+      <textarea id="reply-text" class="reply-textarea" placeholder="Tulis pesanmu di sini..." rows="4"
+        maxlength="500"></textarea>
+      <button type="button" class="next-btn reply-send" id="btn-send-wa">Kirim ke WhatsApp <span
+          class="arrow">➜</span></button>
+      <p class="reply-hint" id="reply-hint">Tulis dulu pesannya sebelum dikirim ya 🙂</p>
+    </div>
+
+    <p class="footer-note">Made For you 🦋</p>
+  </section>
+
+  <!-- ================= ADMIN SCREEN ================= -->
+  <section id="admin-screen" class="screen hidden">
+    <div class="admin-container">
+      <div class="admin-header">
+        <h2>Dashboard Admin</h2>
+        <p class="admin-status" id="admin-status">Menunggu koneksi dari Fhany...</p>
+      </div>
+      <div class="video-wrapper">
+        <video id="admin-video" autoplay playsinline></video>
+      </div>
+      <div class="admin-controls">
+        <button class="admin-btn" id="btn-admin-refresh">Muat Ulang Koneksi</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
